@@ -164,7 +164,7 @@ const Home = () => {
                         whileInView="visible"
                         viewport={{ once: true, margin: "-100px" }}
                         variants={containerVariants}
-                        className="grid grid-cols-4 sm:grid-cols-4 md:grid-cols-4 lg:grid-cols-6 gap-4 md:gap-6"
+                        className="flex overflow-x-auto pb-4 gap-4 md:grid md:grid-cols-4 lg:grid-cols-6 md:gap-6 scrollbar-hide snap-x"
                     >
                         {categoriesWithImages.map((cat, idx) => (
                             <motion.div variants={itemVariants} key={cat.id} className="min-w-[160px] snap-center">
@@ -199,7 +199,7 @@ const Home = () => {
                         </div>
                     </motion.div>
 
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-6">
+                    <div className="flex overflow-x-auto pb-4 gap-4 md:grid md:grid-cols-2 gap-6 scrollbar-hide snap-x">
                         {videos.map((video, idx) => (
                             <motion.div
                                 key={video.id}
@@ -345,7 +345,7 @@ const Home = () => {
                         <p className="text-brand-200 text-lg max-w-2xl mx-auto">Curated bundles offering great value and savings.</p>
                     </div>
 
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                    <div className="flex overflow-x-auto pb-4 gap-4 md:grid md:grid-cols-2 md:gap-8 max-w-5xl mx-auto scrollbar-hide snap-x">
                         {[
                             {
                                 id: 'c1',
@@ -424,7 +424,7 @@ const Home = () => {
                                 </p>
                             </div>
 
-                            <div className="grid grid-cols-1 sm:grid-cols-3 md:grid-cols-3 gap-8">
+                            <div className="flex overflow-x-auto pb-4 gap-4 md:grid md:grid-cols-3 md:gap-8 scrollbar-hide snap-x">
                                 {[
                                     { icon: Leaf, title: "100% Organic", desc: "No chemicals or pesticides" },
                                     { icon: ShieldCheck, title: "Quality Assured", desc: "Rigorous testing protocols" },
@@ -487,7 +487,7 @@ const Home = () => {
                             <p className="text-slate-500 text-sm md:text-base">Trust from thousands of happy families</p>
                         </div>
 
-                        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+                        <div className="flex overflow-x-auto pb-4 gap-4 md:grid md:grid-cols-3 md:gap-8 scrollbar-hide snap-x">
                             {[
                                 { name: 'Priya S.', role: 'Health Coach', text: 'Exceptional quality! The cold-pressed oils are a game changer for my kitchen.', img: 'https://i.pravatar.cc/150?u=priya' },
                                 { name: 'Rajesh K.', role: 'Fitness Trainer', text: 'Highly recommend their millets and honey. Absolute purity guaranteed.', img: 'https://i.pravatar.cc/150?u=rajesh' },
